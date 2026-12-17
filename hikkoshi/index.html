@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>広島市に引っ越してくる子育て家庭へ｜ごみと保育園、最初に知ること｜ひとてま堂</title>
+<meta name="description" content="広島市に引っ越してくる子育て家庭向けに、ごみの出し方と保育園の申し込みで最初に知っておくことをまとめました（非公式・個人の取り組み）。">
+<link rel="canonical" href="https://hitotema-do.github.io/hikkoshi/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="ひとてま堂">
+<meta property="og:title" content="広島市に引っ越してくる子育て家庭へ｜ごみと保育園、最初に知ること">
+<meta property="og:description" content="ごみの収集日、引っ越しで出るごみ、住む前でもできる保育園の申し込み。最初に知っておくことをまとめました。">
+<meta property="og:url" content="https://hitotema-do.github.io/hikkoshi/">
+<meta property="og:image" content="https://hitotema-do.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<meta name="theme-color" content="#F7F1E5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #F7F1E5; --ink: #2B2420; --sub: #7A6A5C; --red: #D2412F; --green: #0B6E6E; --line: #E2D9C8; --card: #FFFFFF; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif; font-size: 16px; line-height: 1.75; }
+.band { height: 10px; background: var(--red); }
+.wrap { max-width: 480px; margin: 0 auto; padding: 16px 16px 32px; }
+.crumb { font-size: 13px; color: var(--sub); margin: 0 0 10px; }
+.crumb a { color: var(--ink); }
+header { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; }
+header img { width: 44px; height: 44px; border-radius: 50%; }
+h1 { font-size: 22px; line-height: 1.45; margin: 4px 0 14px; }
+.box { background: var(--card); border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; border: 1px solid var(--line); }
+.box h2 { font-size: 17px; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; line-height: 1.4; }
+.num { flex: none; display: inline-block; min-width: 26px; height: 26px; border-radius: 13px; color: #fff; font-size: 14px; text-align: center; line-height: 26px; }
+.g .num { background: var(--green); } .r .num { background: var(--red); } .k .num { background: var(--ink); }
+.box p { margin: 4px 0; }
+.box ul, .summary ul { margin: 4px 0; padding-left: 1.2em; }
+.box li { margin: 2px 0; }
+.summary { background: #fff; border: 1.5px solid var(--ink); border-radius: 14px; padding: 10px 14px; margin: 0 0 14px; }
+.summary b { display: block; margin-bottom: 2px; }
+.btn { display: block; text-align: center; color: #fff; text-decoration: none; border-radius: 10px; padding: 11px; margin: 8px 0 2px; font-weight: 700; font-size: 15px; }
+.btn.g { background: var(--green); } .btn.r { background: var(--red); }
+.small { font-size: 13px; color: var(--sub); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 4px 0; }
+td { border-top: 1px solid var(--line); padding: 6px 4px; vertical-align: top; }
+td:first-child { white-space: nowrap; font-weight: 700; width: 7.5em; }
+.foot { margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--sub); font-size: 12px; text-align: center; line-height: 1.6; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+</style>
+<script>
+// ひとてま堂の数え係：このページを、この端末で1日1回だけ「+1」する（名前や端末を見分ける番号は送らない）。
+// 作者の端末（アプリ側で「数えない」にしたもの）は数えない
+(function () {
+  try {
+    if (localStorage.getItem("hitotema.count.off")) return;
+    var KEY = "hitotema.page.hikkoshi", page = "引っ越しページ";
+    var day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    if (localStorage.getItem(KEY) === day) return;
+    localStorage.setItem(KEY, day);
+    var ref = ""; try { ref = new URL(document.referrer).hostname; if (ref === location.hostname) ref = "self"; } catch (e) {}
+    navigator.sendBeacon("https://hitotema-count.hitotema-do.workers.dev/page",
+      new Blob([JSON.stringify({ a: "gominavi", p: page, r: ref })], { type: "text/plain" }));
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<div class="band"></div>
+<div class="wrap">
+  <p class="crumb"><a href="../">ひとてま堂</a> ＞ 引っ越してくる方へ</p>
+  <header><img src="../icon-180.png" alt="" width="44" height="44"><span class="small">ひとてま堂のまとめ</span></header>
+  <h1>広島市に引っ越してくる子育て家庭へ<br>ごみと保育園、最初に知ること</h1>
+
+  <div class="summary"><b>3行で言うと</b><ul>
+    <li>ごみの収集日は町ごとに違い、市の指定袋はありません</li>
+    <li>引っ越しで一度にたくさん出るごみは、市では収集しません</li>
+    <li>保育園は、住む前でも、入園日までに転入する予定なら申請できます</li>
+  </ul></div>
+
+  <div class="box g"><h2><span class="num">1</span>ごみ：まず自分の町の収集日</h2>
+    <p>収集日は町ごとに違います。どれも収集日の朝8時30分までに出します。</p>
+    <ul><li>市の指定袋はありません</li><li>お菓子の袋はリサイクルプラ、おもちゃはその他プラ</li><li>電池は有害ごみ</li></ul>
+    <a class="btn g" data-app href="https://hitotema-do.github.io/gominavi/hikkoshi/">ゴミナビの「引っ越してきた方へ」を見る ›</a>
+  </div>
+
+  <div class="box g"><h2><span class="num">2</span>引っ越しで出るごみ</h2>
+    <p>引っ越しなどで一度にたくさん出るごみは、市では収集しません。自分で市の処理施設に持ち込むか、市の許可を受けた業者に頼みます。</p>
+    <p>家具・ふとんなどの大型ごみは、予約制・有料です。</p>
+    <a class="btn g" data-app href="https://hitotema-do.github.io/gominavi/oogata/">大型ごみの料金を調べる ›</a>
+  </div>
+
+  <div class="box r"><h2><span class="num">3</span>保育園：住む前でも申請できる</h2>
+    <p>入園日までに広島市に転入する予定なら、住民票がなくても申請できます。出すのは区の福祉課です。</p>
+    <table>
+      <tr><td>5月以降の入園</td><td>希望する月の前月10日が締切（土日・祝日なら次の開庁日）</td></tr>
+      <tr><td>結果</td><td>希望する月の前月20日ごろに発送</td></tr>
+      <tr><td>空き状況</td><td>市が毎月はじめに更新</td></tr>
+    </table>
+    <a class="btn r" data-app href="https://hitotema-do.github.io/hoikuen-map/">保育園の空きを地図で見る ›</a>
+    <a class="btn r" data-app href="https://hitotema-do.github.io/hoikuen-map/ku/">区ごとの空きを見る ›</a>
+  </div>
+
+  <div class="box k"><h2><span class="num">4</span>1年の流れ（4月入園）</h2>
+    <table>
+      <tr><td>11月下旬〜1月</td><td>一次の申請（2027年4月入園分は11/24〜1/12）</td></tr>
+      <tr><td>2月</td><td>一次の結果（2/16発送）、二次の申請（2/19〜2/26）</td></tr>
+      <tr><td>3月</td><td>二次の結果（3/9発送）</td></tr>
+    </table>
+    <p class="small">今年度の日程です。来年度の分は、市の発表を待って書き直します。</p>
+  </div>
+
+  <p class="small">出典：広島市「保育園等の入園について」「保育園等の空き状況」「家庭ごみの正しい出し方」「よくある質問と回答」。最新の情報は広島市のホームページで確かめてください。</p>
+  <div class="foot">広島市などの公開データをもとに、個人で作っています。広島市の公式サービスではありません。<br>© 2026 ひとてま堂</div>
+</div>
+<script>
+// どこから来たか（?from=x など）を、アプリへのリンクに引き継ぐ。目印がなければ「引っ越しページから」
+(function () {
+  var from = (new URLSearchParams(location.search).get("from") || "").replace(/[^a-z0-9_-]/gi, "").slice(0, 20) || "hikkoshi";
+  document.querySelectorAll("a[data-app]").forEach(function (a) {
+    var u = new URL(a.href); u.searchParams.set("from", from); a.href = u.toString();
+  });
+})();
+</script>
+</body>
+</html>

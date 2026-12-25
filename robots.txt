@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://hitotema-do.github.io/sitemap.xml
 Sitemap: https://hitotema-do.github.io/gominavi/sitemap.xml
 Sitemap: https://hitotema-do.github.io/hoikuen-map/sitemap.xml
 Sitemap: https://hitotema-do.github.io/gominavi/sitemap.txt
